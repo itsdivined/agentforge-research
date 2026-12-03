@@ -1,0 +1,69 @@
+{
+  "question": "How do multi-agent critique loops improve research quality compared to single-pass RAG?",
+  "sub_tasks": [
+    "Define key concepts related to: How do multi-agent critique loops improve research quality compared to single-pass RAG?",
+    "Compare approaches or trade-offs for: How do multi-agent critique loops improve research quality compared to single-pass RAG?",
+    "Summarize practical implications and risks for: How do multi-agent critique loops improve research quality compared to single-pass RAG?"
+  ],
+  "sources": [
+    "evaluation_and_cost.md",
+    "multi_agent_systems.md",
+    "rag_vs_multi_agent.md",
+    "research_methodology.md",
+    "web:compare-approaches-or-trade-offs-for-how-do-mult-overview",
+    "web:compare-approaches-or-trade-offs-for-how-do-mult-practices",
+    "web:define-key-concepts-related-to-how-do-multi-agen-overview",
+    "web:define-key-concepts-related-to-how-do-multi-agen-practices",
+    "web:summarize-practical-implications-and-risks-for-h-overview",
+    "web:summarize-practical-implications-and-risks-for-h-practices"
+  ],
+  "loop_count": 1,
+  "tokens_est": 2729,
+  "cost_est_usd": 0.005458,
+  "llm_provider": "mock",
+  "critique": {
+    "approved": true,
+    "needs_more_research": false,
+    "feedback": "Claims are adequately supported after the follow-up research pass."
+  },
+  "trace": [
+    {
+      "agent": "planner",
+      "action": "created_plan",
+      "detail": "3 sub-tasks",
+      "tokens_est": 106
+    },
+    {
+      "agent": "researcher",
+      "action": "gathered_evidence",
+      "detail": "Gathered 18 evidence items across 3 task(s)",
+      "tokens_est": 1061
+    },
+    {
+      "agent": "critic",
+      "action": "reviewed_evidence",
+      "detail": "Coverage is incomplete on trade-offs. Re-research remaining sub-tasks with fresh sources.",
+      "tokens_est": 38
+    },
+    {
+      "agent": "researcher",
+      "action": "gathered_evidence",
+      "detail": "Gathered 12 evidence items across 2 task(s)",
+      "tokens_est": 709
+    },
+    {
+      "agent": "critic",
+      "action": "reviewed_evidence",
+      "detail": "Claims are adequately supported after the follow-up research pass.",
+      "tokens_est": 32
+    },
+    {
+      "agent": "writer",
+      "action": "wrote_report",
+      "detail": "Report length=3135 chars; sources=10",
+      "tokens_est": 783
+    }
+  ],
+  "evidence_count": 30,
+  "report_path": "data/findings/sample_report.md"
+}
